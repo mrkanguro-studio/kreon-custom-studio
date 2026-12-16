@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>KREON Custom Studio | Polos personalizados e impresión 3D en Lima</title>
+  <meta name="description" content="Personaliza polos sublimados y figuras impresas en 3D en Lima, Perú. Explora el catálogo de KREON, sube tu diseño y solicita una cotización.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="KREON Custom Studio · Dale forma a tus ideas">
+  <meta property="og:description" content="Diseña un polo o una figura personalizada en 3D y pide una cotización.">
+  <meta property="og:image" content="img/portada.webp">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <link rel="icon" href="img/kreon.webp" type="image/webp">
+  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/estudio.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"KREON Custom Studio","description":"Estudio de sublimación de polos e impresión 3D en Lima, Perú.","areaServed":{"@type":"City","name":"Lima"}}</script>
+  <script defer src="js/catalogo.js"></script>
+  <script defer src="js/iconos.js"></script>
+  <script defer src="js/figura.js"></script>
+  <script defer src="js/vista-local.js"></script>
+  <script defer src="js/estudio.js"></script>
+  <script defer src="js/tienda.js"></script>
+  <script defer src="js/panel.js"></script>
+</head>
+<body>
+  <a class="skip" href="#catalogo">Ir al catálogo</a>
+  <header class="header">
+    <div class="wrap bar">
+      <a class="brand" href="#inicio" aria-label="KREON Custom Studio, inicio">
+        <img src="img/kreon.webp" alt="Logo de KREON" width="56" height="56">
+        <span>KREON<small>CUSTOM STUDIO</small></span>
+      </a>
+      <nav id="nav" aria-label="Menú principal">
+        <a class="active" href="#inicio">Inicio</a>
+        <div class="drop">
+          <button id="catToggle" aria-expanded="false" aria-controls="catMenu">Catálogo <i data-i="down"></i></button>
+          <div id="catMenu" hidden>
+            <a href="#catalogo" data-filter="todos"><i data-i="grid"></i>Todo el catálogo</a>
+            <a href="#catalogo" data-filter="polo"><i data-i="shirt"></i>Polos sublimados</a>
+            <a href="#catalogo" data-filter="figura"><i data-i="box"></i>Impresión 3D</a>
+          </div>
+        </div>
+        <button data-open="studio">Personalizar</button>
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#galeria">Galería</a>
+        <a class="narrow" href="#preguntas">Preguntas frecuentes</a>
+        <a class="narrow" href="#contacto">Contacto</a>
+      </nav>
+      <div class="actions">
+        <button class="icon" data-open="search" aria-label="Buscar productos"><i data-i="search"></i></button>
+        <button class="icon" data-open="favorites" aria-label="Mis favoritos"><i data-i="heart"></i><b id="favNumber" hidden></b></button>
+        <span class="rule"></span>
+        <button class="btn solid compact" data-open="bag" aria-label="Cotizar, ver mi lista"><i data-i="bag"></i><span>Cotizar</span><b id="bagNumber" hidden></b></button>
+        <button id="menu" class="icon" aria-expanded="false" aria-label="Abrir menú" aria-controls="nav"><i data-i="menu"></i></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="inicio" class="hero" aria-label="Colecciones de KREON" aria-roledescription="carrusel">
+      <div class="wrap heroInside">
+        <div class="copy">
+          <div class="kicker"><b class="slashes" aria-hidden="true"></b> Diseño y personalización</div>
+          <h1 id="headline">Dale forma<br>a tus <em>ideas.</em></h1>
+          <p id="lead">Polos sublimados y figuras 3D personalizadas.<br> Tú pones la idea, nosotros la hacemos realidad.</p>
+          <div class="buttons">
+            <button class="btn solid" id="heroCreate" data-open="studio"><i data-i="wand"></i><span>Personaliza ahora</span></button>
+            <a class="btn light" href="#catalogo" data-filter="todos">Ver catálogo</a>
+          </div>
+          <div class="sliderControls" aria-label="Controles del carrusel">
+            <button class="circle" data-slide="-1" aria-label="Colección anterior"><i data-i="left"></i></button>
+            <div class="dots">
+              <button data-go="0" aria-label="Colección azul" aria-pressed="true"></button>
+              <button data-go="1" aria-label="Colección naranja" aria-pressed="false"></button>
+              <button data-go="2" aria-label="Colección violeta" aria-pressed="false"></button>
+            </div>
+            <button class="circle" data-slide="1" aria-label="Siguiente colección"><i data-i="right"></i></button>
+          </div>
+        </div>
+        <div class="heroArt" id="heroArt">
+          <picture><source media="(max-width: 740px)" srcset="img/portada-m.webp"><img id="heroPic" src="img/portada.webp" fetchpriority="high" width="1536" height="1024" alt="Polo blanco con dragón azul y figura de colección con polera azul"></picture>
+          <button class="spot first" data-product="dragon" aria-label="Ver Polo Dragón Azul" data-caption="Polo Dragón Azul"><i data-i="plus"></i></button>
+          <button class="spot second" data-product="urbano" aria-label="Ver Figura Urban Blue" data-caption="Figura Urban Blue"><i data-i="plus"></i></button>
+        </div>
+      </div>
+    </section>
+    <section id="catalogo" class="wrap catalog block">
+      <div class="heading">
+        <h2>Nuestro catálogo</h2>
+        <div class="filters" aria-label="Categorías">
+          <button aria-pressed="true" data-filter="todos">Todos</button>
+          <button aria-pressed="false" data-filter="polo"><i data-i="shirt"></i>Polos</button>
+          <button aria-pressed="false" data-filter="figura"><i data-i="box"></i>Impresión 3D</button>
+        </div>
+      </div>
+      <div class="grid" id="products" aria-live="polite"></div>
+      <div class="catalogEnd"><p>Imágenes ilustrativas y precios referenciales en soles.</p><button class="btn outline" id="showMore">Ver más productos <i data-i="down"></i></button></div>
+      <noscript>Activa JavaScript para ver los productos y personalizar tu pedido.</noscript>
+    </section>
+    <section id="servicios" class="services">
+      <div class="wrap block">
+        <div class="heading"><h2>Personaliza a tu manera</h2></div>
+        <div class="serviceGrid">
+          <article><img loading="lazy" src="img/prensa.webp" alt="Proceso de sublimación del polo Dragón Azul" width="619" height="619"><div>
+            <h3>Sublimación de polos</h3><p>Combina imágenes y texto en el frente o la espalda. Elige tu talla de la S a la XXL.</p>
+            <button class="btn light" data-studio="polo"><i data-i="shirt"></i>Diseñar mi polo</button></div></article>
+          <article><img loading="lazy" src="img/impresora.webp" alt="Figura de dragón azul en una impresora 3D" width="619" height="619"><div>
+            <h3>Impresión 3D</h3><p>Prueba peinados, colores y accesorios en un personaje 3D. Sube una foto de referencia y gira la figura.</p>
+            <button class="btn light" data-studio="figura"><i data-i="box"></i>Crear mi figura</button></div></article>
+        </div>
+      </div>
+    </section>
+    <section id="nosotros" class="wrap block story">
+      <img loading="lazy" src="img/taller.webp" alt="Recreación ilustrativa de dos hermanos diseñando en un taller" width="619" height="619">
+      <div><div class="kicker"><b class="slashes"></b>Nosotros</div>
+        <h2>Dos hermanos,<br>un mismo taller.</h2>
+        <p>KREON nació en Lima de una inquietud que compartimos dos hermanos apasionados por el arte y el diseño. ¿Cómo se vería ese personaje que dibujamos si pudiéramos sostenerlo en la mano o llevarlo en un polo?</p>
+        <p>Así juntamos la sublimación y la impresión 3D en un solo estudio. Trabajamos contigo desde el primer boceto hasta elegir los colores, el tamaño y el acabado de tu pieza.</p>
+        <button class="btn solid" data-open="quote"><i data-i="message"></i>Cuéntanos tu idea</button>
+      </div>
+    </section>
+    <section id="galeria" class="wrap block gallery">
+      <div class="heading"><h2>Galería del estudio</h2><p id="galleryNote">Referencias visuales de piezas y procesos.</p></div>
+      <div class="mosaic" id="gallery"></div>
+    </section>
+    <section id="preguntas" class="wrap block questions">
+      <div><h2>Preguntas<br> frecuentes</h2><a class="under" href="#contacto">Contáctanos</a></div>
+      <div>
+        <details><summary>¿Qué materiales usan?</summary><p>Para sublimar trabajamos con polos claros de poliéster. Las figuras se imprimen por capas con filamento PLA. El acabado y los colores se acuerdan según cada diseño.</p></details>
+        <details><summary>¿Qué imagen puedo subir?</summary><p>Usa una foto o ilustración propia, o que tengas permiso de utilizar. Aceptamos JPG, PNG y WebP de hasta 10 MB. Para polos te recomendamos un PNG con fondo transparente. Para figuras, una foto frontal bien iluminada.</p></details>
+        <details><summary>¿La figura quedará igual que en la foto?</summary><p>El editor te muestra un personaje base personalizable. La foto sirve como referencia para el modelado. Antes de producir, acordamos contigo qué rasgos y detalles se pueden reproducir.</p></details>
+        <details><summary>¿Cuánto tiempo toma la producción?</summary><p>Depende de la cantidad, el tamaño y la complejidad. En la cotización te confirmamos el plazo. Si es para una fecha especial, inclúyela en tu solicitud.</p></details>
+        <details><summary>¿Cómo se paga y cómo recibo el pedido?</summary><p>Te confirmamos el importe, los medios de pago, las opciones de entrega y el costo de envío antes de comenzar. La solicitud de cotización es gratuita y no genera un cobro.</p></details>
+        <details><summary>¿Puedo cotizar por cantidad?</summary><p>Sí. Agrega las piezas a tu lista e indica las unidades que necesitas. Para un grupo con distintos nombres o tallas puedes incluir el detalle en los comentarios.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer id="contacto">
+    <div class="wrap">
+      <div class="contact">
+        <div><h2>Hablemos de tu idea.</h2><p>KREON Custom Studio · Lima, Perú</p></div>
+        <div class="reach"><div id="channels"></div><button class="btn light" data-open="quote"><i data-i="message"></i>Solicitar cotización</button></div>
+      </div>
+      <div class="footNav"><span>© <span id="year"></span> KREON Custom Studio</span>
+        <a href="#preguntas">Preguntas frecuentes</a>
+        <button data-open="privacy">Privacidad</button>
+        <button data-open="terms">Condiciones de compra</button>
+        <button id="panelLink" data-open="admin" hidden><i data-i="lock"></i>Administración</button>
+      </div>
+    </div>
+  </footer>
+  <button class="wa" aria-label="Consultar por WhatsApp" title="Consultar por WhatsApp" data-open="whatsapp"><i data-i="whatsapp"></i></button>
+  <dialog id="modal" aria-labelledby="modalTitle"></dialog>
+  <dialog id="confirm" aria-labelledby="confirmTitle"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

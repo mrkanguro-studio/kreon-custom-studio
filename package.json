@@ -1,0 +1,14 @@
+{
+  "name": "kreon-custom-studio",
+  "type": "module",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "node server/local.js",
+    "start": "node server/local.js",
+    "test": "node --test"
+  }
+}
