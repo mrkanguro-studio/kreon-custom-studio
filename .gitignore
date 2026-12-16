@@ -1,0 +1,17 @@
+node_modules/
+.datos/
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.wrangler/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.log
+Thumbs.db
+.DS_Store
